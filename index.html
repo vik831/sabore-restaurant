@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3efe7">
+  <meta name="description" content="SABORÊ — cozinha de estação, ingredientes honestos e encontros à mesa. Restaurante fictício, projeto demonstrativo.">
+  <meta property="og:title" content="SABORÊ — Um lugar para sentir">
+  <meta property="og:description" content="Cozinha de estação, ingredientes honestos e encontros à mesa.">
+  <meta property="og:type" content="website">
+  <title>SABORÊ — Um lugar para sentir</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header" id="topo">
+    <a class="wordmark" href="#topo" aria-label="SABORÊ, início">saborê<span>.</span><small>COZINHA DE ESTAÇÃO</small></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav id="mainNav" class="nav" aria-label="Navegação principal">
+      <a href="#historia">Nossa casa</a><a href="#cardapio">Cardápio</a><a href="#ambiente">Ambiente</a><a href="#visite">Visite</a>
+      <button class="cart-trigger" type="button" aria-haspopup="dialog" aria-controls="cartDialog">Sacola <span class="cart-count" id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="hero-photo" role="img" aria-label="Mesa posta em restaurante acolhedor"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-copy wrap">
+        <p class="eyebrow"><i></i> Comer com tempo</p>
+        <h1>Um lugar<br>para <em>sentir.</em></h1>
+        <p>Ingredientes de verdade, cozinha viva e uma mesa sempre pronta para receber.</p>
+        <a class="button button-cream" href="#cardapio">Descubra o cardápio <span aria-hidden="true">↓</span></a>
+      </div>
+      <span class="hero-caption">COZINHA DE ESTAÇÃO · MENU DEMONSTRATIVO</span>
+    </section>
+
+    <section class="story section wrap" id="historia">
+      <div class="story-mark" aria-hidden="true">S<span>✳</span></div>
+      <div><p class="eyebrow dark-eyebrow">01 / Nossa casa</p><h2>Da feira à mesa,<br>com <em>intenção.</em></h2></div>
+      <div class="story-text"><p>No SABORÊ, a cozinha acompanha o ritmo das estações. O cardápio muda com os ingredientes, respeita o tempo de cada preparo e celebra o prazer simples de compartilhar uma boa refeição.</p><p>Um restaurante imaginado para encontros sem pressa e sabores que ficam na memória.</p><a class="under-link" href="#visite">Venha conhecer <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="menu-section section" id="cardapio">
+      <div class="wrap">
+        <div class="menu-heading"><div><p class="eyebrow dark-eyebrow">02 / Cardápio digital</p><h2>Feito para<br><em>abrir o apetite.</em></h2></div><p>Uma seleção demonstrativa de pratos autorais.<br>Escolha seus favoritos e monte sua sacola.</p></div>
+        <div class="menu-toolbar">
+          <div class="category-tabs" role="group" aria-label="Filtrar por categoria">
+            <button class="category-tab is-active" data-category="todos" aria-pressed="true">Tudo</button>
+            <button class="category-tab" data-category="entradas" aria-pressed="false">Entradas</button>
+            <button class="category-tab" data-category="principais" aria-pressed="false">Principais</button>
+            <button class="category-tab" data-category="sobremesas" aria-pressed="false">Sobremesas</button>
+            <button class="category-tab" data-category="bebidas" aria-pressed="false">Bebidas</button>
+          </div>
+          <button class="cart-trigger cart-trigger-inline" type="button" aria-haspopup="dialog" aria-controls="cartDialog">Ver sacola <span class="cart-count">0</span> <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card" data-category="entradas"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Salada colorida com folhas e legumes da estação" loading="lazy"><span class="dish-tag">Para começar</span></div><div class="dish-info"><div><h3>Folhas da estação</h3><p>Folhas frescas, pera, castanhas e vinagrete cítrico.</p></div><div class="dish-bottom"><b>R$ 28,00</b><button type="button" class="add-button" data-add="folhas" aria-label="Adicionar Folhas da estação à sacola">+</button></div></div></article>
+          <article class="menu-card" data-category="entradas"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Bruschetta artesanal com tomate e manjericão" loading="lazy"><span class="dish-tag">Da casa</span></div><div class="dish-info"><div><h3>Bruschetta da horta</h3><p>Pão de fermentação natural, tomate e manjericão.</p></div><div class="dish-bottom"><b>R$ 24,00</b><button type="button" class="add-button" data-add="bruschetta" aria-label="Adicionar Bruschetta da horta à sacola">+</button></div></div></article>
+          <article class="menu-card" data-category="principais"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Massa artesanal servida com ervas frescas" loading="lazy"><span class="dish-tag">Favorito</span></div><div class="dish-info"><div><h3>Massa do momento</h3><p>Massa artesanal, molho de tomate assado e parmesão.</p></div><div class="dish-bottom"><b>R$ 48,00</b><button type="button" class="add-button" data-add="massa" aria-label="Adicionar Massa do momento à sacola">+</button></div></div></article>
+          <article class="menu-card" data-category="principais"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Prato grelhado com acompanhamentos frescos" loading="lazy"><span class="dish-tag">Da estação</span></div><div class="dish-info"><div><h3>Legumes na brasa</h3><p>Legumes sazonais, coalhada da casa e ervas.</p></div><div class="dish-bottom"><b>R$ 42,00</b><button type="button" class="add-button" data-add="legumes" aria-label="Adicionar Legumes na brasa à sacola">+</button></div></div></article>
+          <article class="menu-card" data-category="sobremesas"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Sobremesa cremosa servida com frutas frescas" loading="lazy"><span class="dish-tag">Doce final</span></div><div class="dish-info"><div><h3>Creme de baunilha</h3><p>Creme leve, frutas da estação e crocante de mel.</p></div><div class="dish-bottom"><b>R$ 22,00</b><button type="button" class="add-button" data-add="creme" aria-label="Adicionar Creme de baunilha à sacola">+</button></div></div></article>
+          <article class="menu-card" data-category="bebidas"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&amp;fit=crop&amp;w=850&amp;q=80" alt="Bebida refrescante com limão e ervas" loading="lazy"><span class="dish-tag">Sem álcool</span></div><div class="dish-info"><div><h3>Refresco da casa</h3><p>Fruta, limão, água com gás e folhas frescas.</p></div><div class="dish-bottom"><b>R$ 14,00</b><button type="button" class="add-button" data-add="refresco" aria-label="Adicionar Refresco da casa à sacola">+</button></div></div></article>
+        </div>
+        <p class="menu-note" id="cartStatus" role="status" aria-live="polite">Cardápio e valores ilustrativos para demonstração.</p>
+      </div>
+    </section>
+
+    <section class="ambience section wrap" id="ambiente">
+      <div class="ambience-text"><p class="eyebrow dark-eyebrow">03 / Um convite</p><h2>Boa comida.<br><em>Melhor companhia.</em></h2><p>Uma mesa cheia aproxima histórias. O resto a gente deixa por conta da conversa.</p><a class="under-link" href="#visite">Planeje sua visita <span aria-hidden="true">↗</span></a></div>
+      <div class="ambience-images"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" alt="Salão de restaurante com mesas preparadas" loading="lazy"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Mesa posta para uma refeição compartilhada" loading="lazy"></div>
+    </section>
+
+    <section class="visit section" id="visite">
+      <div class="wrap visit-grid"><div><p class="eyebrow">04 / Visite</p><h2>Um lugar à<br><em>sua espera.</em></h2><p class="visit-copy">Endereço cenográfico · cidade fictícia</p></div><div class="hours"><h3>Horários da casa</h3><p>Terça a quinta <span>12h — 22h</span></p><p>Sexta e sábado <span>12h — 23h</span></p><p>Domingo <span>12h — 17h</span></p><p>Segunda <span>Fechado</span></p><a href="#cardapio" class="button button-cream">Explorar menu <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+  </main>
+
+  <dialog class="cart-dialog" id="cartDialog" aria-labelledby="cartTitle">
+    <div class="cart-header"><div><p class="eyebrow dark-eyebrow">SABORÊ / SUA ESCOLHA</p><h2 id="cartTitle">Sua sacola</h2></div><button class="close-cart" type="button" aria-label="Fechar sacola">×</button></div>
+    <div class="cart-lines" id="cartLines"></div>
+    <div class="cart-empty" id="cartEmpty">Sua sacola ainda está vazia.<br><a href="#cardapio" class="under-link">Ver o cardápio ↗</a></div>
+    <div class="cart-footer"><div class="cart-total"><span>Total demonstrativo</span><strong id="cartTotal">R$ 0,00</strong></div><p>O site não processa pagamento nem confirma pedidos.</p><button class="button button-dark order-button" id="sendOrder" type="button" disabled>Preparar pedido no WhatsApp <span aria-hidden="true">↗</span></button><p class="order-notice" id="orderNotice" role="status" aria-live="polite"></p></div>
+  </dialog>
+
+  <footer class="footer"><a class="wordmark" href="#topo">saborê<span>.</span><small>COZINHA DE ESTAÇÃO</small></a><p>Projeto demonstrativo · marca, cardápio e endereço fictícios.</p><a href="#topo">Voltar ao início ↑</a></footer>
+</body>
+</html>
